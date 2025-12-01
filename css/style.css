@@ -1,0 +1,290 @@
+:root{
+    --blanco:#ffffff;
+    --rojooscuro:#780000;
+    --rojo:#c1121f;
+    --rojologo:#ed3939;
+    --rojologoclaro:#ed3939e5;
+    --gris:#e2e2e2;
+    --grissombra:#f5f5f5;
+    --azuloscuro:#003049;
+    --azulclaro:#669bbc;
+    --negro:#000000;
+}
+
+/*---Config Global---------------------------------------------------------------------*/
+body{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    background-color: rgb(240, 240, 240);
+}
+span {
+    font-size: 1.25rem;
+}
+a {
+    text-decoration: none;
+    color:var(--negro);
+    padding-right: 2.5rem;
+}
+button:hover{
+    transform: scale(1.25);
+}
+dd{
+    display: list-item;
+    list-style-type: square;
+}
+/*inicio del encabezado de la pagina*/
+header {
+    height: 5rem;
+    padding: 2.5rem;
+    background-color:var(--gris);
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+.navegacio{
+    height: 2rem;
+    text-align: center;
+}
+.Encabezado{
+    display: flex;
+}
+.Logo{
+    margin-right: 1.5rem;
+}
+.Logo:hover{                    /*Los dos puntos agregan propiedades extras a las etiquetas y clases*/
+    transform: scale(1.15);     /*en este caso, el hover, hace que se hagan mas grandes las columnas.*/
+}
+/*Fin del encabezado de la pagina*/
+/*Empieza el pie de pagina*/
+footer{
+    background-color: var(--blanco);
+    border: var(--azuloscuro);
+    border: solid;
+    border-bottom: 0rem;
+    border-left: 0rem;
+    border-right: 0rem;
+    text-align: center;
+    height: 4.7rem;
+}
+/*termina el pie de pagina.*/
+/*---Config Del Index-------------------------------------------------------------------*/
+/*Aqui inica la zona de la imagen de fondo*/
+.fondoimagen{
+    background-image:url(../IMGsBack/iessineu_gallery_13.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 26rem;
+
+    border-width: 0.25rem;
+    border-style:solid;
+    border-color: var(--azuloscuro);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;  
+}
+.tituloimagen{
+    justify-content:center;
+    text-align: center;
+}
+.textoimagen{
+    justify-content:center;
+    text-align: center;
+    display: flex;
+    flex-direction:row;
+}
+.localizacio{
+    padding-right: 1.15rem;
+}
+.localizacio:hover{
+    transform: scale(1.25);
+}
+.botonimagen{
+    justify-content:center;
+    text-align: center;
+}
+.semitransparente{
+    background-color: #ffffff88;
+
+    border: 0.15rem;
+    border-style: solid;
+    border-color: var(--azuloscuro);
+    border-radius: 2rem;
+
+    width: 50rem;
+    height: 10rem;
+}
+/*Aqui termina la zona de la foto*/
+/*Aqui inician las columnas del index*/
+.Pilar{
+    padding-top: 2.5rem;
+    display: flex;
+    text-align: center;
+}
+.titulocolumna{
+    text-align: center;
+}
+.imgcolumnes{
+    padding: 1.5rem;
+    border:solid;
+    border-radius: 4rem;
+    border-color: var(--rojo);
+}
+.columna{
+    flex: 1;                    /*Necesario para que las columnas tenga la misma anchura*/
+
+    background-color: var(--blanco);
+    border-radius: 1.5rem;
+    border-width: 0.55rem;
+    border-style:double;
+    border-color: var(--rojo);
+
+    margin: 1.25rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;    
+}
+.columna:hover{                 
+    transform: scale(1.05);     
+}
+p{
+    margin-left: 1.15rem;
+    margin-right: 1.15rem;
+}
+/*Termina la zona de columnas*/
+/*---Termina la Config Del Index-------------------------------------------------------------------*/
+/*---Config Del pedazo texto del sobre el centro-------------------------------------------------------------------*/
+.color1{
+    background-color: var(--azulclaro);
+    display: flex;
+}
+.sobrecolor1{
+    background-color: var(--gris);
+    border-radius: 3rem;
+    margin: 1.5rem;
+}
+.textcentral{
+    text-align: center;
+    flex-direction: column;
+    margin: 2rem;
+    
+}
+.imgcentral{
+    height: 25.75rem;
+    width: 50rem;
+
+    display: block;
+    margin: auto;
+
+}
+.textocontacte{
+    margin: 2.5rem;
+    text-align: justify;
+}
+blockquote{
+    border-top-width: 0.10rem;
+    border-top-color: var(--negro);
+    border-top-style: solid;
+
+    border-bottom-width: 0.10rem;
+    border-bottom-color: var(--negro);
+    border-bottom-style: solid;
+
+    text-align: center;
+    margin-left: 15rem;
+    margin-right: 15rem;
+}
+/*---Termina l config Del pedazo texto del sobre el centro-------------------------------------------------------------------*/
+/*---Config de la pagina de Estudios----------------------------------------------------------------------------*/
+.block1,
+.block2,
+.block3{
+    margin: 2.5rem;
+    padding-top: 0.55rem;
+}
+.block3{
+    padding-bottom: 0.55rem;
+}
+.sobrecolor2{
+    background-color: var(--gris);
+    border-radius: 3rem;
+    margin: 1.5rem;
+}
+.titolblock{
+    border: var(--negro);
+    border: solid;
+    border-top: 0rem;
+    border-left: 0rem;
+    border-right: 0rem;
+    border-width: 0.15rem;
+
+    padding-bottom: 1rem;
+}
+/*---Termina la config de la pagina de Estudios----------------------------------------------------------------------------*/
+/*---Config de la galeria------------------------------------------------------------------------------------------------*/
+/* Imagenes retacgulares superiores */
+#g1 { grid-area: g1; width: 36rem; height: 24rem; }
+#g2 { grid-area: g2; width: 36rem; height: 24rem; }
+/* Imagenes retacgulares superiores */
+/*Imagenes de cuadros*/
+#g3 { grid-area: g3; width: 18rem; height: 18rem; }
+#g4 { grid-area: g4; width: 18rem; height: 18rem; }
+#g5 { grid-area: g5; width: 18rem; height: 18rem; }
+#g6 { grid-area: g6; width: 18rem; height: 18rem; }
+/*Imagenes de cuadros*/
+/*Imagen retacgular vertical*/
+#g7 { grid-area: g7; width: 30rem; height: 40rem; }
+/*Imagen retacgular vertical*/
+.titolgaleria {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.img-box {
+  position: relative;
+  width:50%;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.overlay{
+  justify-content:center;
+  text-align: center;           /*Jajaja, no supe como hacer que el texto apareciera en medio de la imagen*/
+  display: flex;
+  flex-direction:row;
+}   
+.img-box .overlay {
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 0;
+
+  background: #0000009c;
+  color:var(--blanco);
+  text-align: center;
+  opacity: 0;
+}
+.galeria-mockup {
+  margin: 1.5rem;
+}
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.img-box:hover .overlay {
+    opacity: 1; 
+}
+.galeria-grid { 
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  object-position: center;
+  grid-gap: 1rem;
+  grid-template-areas:
+    "g1 g1 g2 g2"
+    "g3 g4 g7 g7"
+    "g5 g6 g7 g7";
+}
+/*---Fin de la config de la galeria------------------------------------------------------------------------------------------------*/

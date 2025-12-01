@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="css/style.css" as="style">    <!--Se necesitan vincular al css para que se aplique el estilo.-->
+    <link href="css/style.css" rel="stylesheet">
+    <title>Contacte</title>
+</head>
+
+<body>
+    <header>
+
+<section class="Encabezado">
+    <a href="https://redols.caib.es/c07008481/">
+        <img alt="Logo" src="IMG/LogoInstituto.png" width="110" height="100" class="Logo">
+    </a>
+    <h1>IES SINEU <span>25 Anys</span></h1>          
+</section>
+
+</header>
+
+<div class="navegacio">
+    <nav>           
+       <h4> 
+        <a class="TextMenu" href="index.html">Inici</a>
+        <a class="TextMenu" href="about.html">Sobre nosaltres</a>             
+        <a class="TextMenu" href="estudis.html">Estudis</a>
+        <a class="TextMenu" href="imatges.html">Galeria de Imatges</a>
+       </h4>
+    </nav>
+</div>
+
+<section>
+    <h2>Formulari</h2>
+    <section>
+
+        <h3>Contacta omplint tots els camps</h3>
+
+        <form>      <!--todos los apartados del formulario se deben estar dentro de un <div>-->
+            <fieldset>
+                <legend>Nom:</legend>    
+                <input type="text" placeholder="El teu nom aqui">   <!--El placehoder es lo que se ve dentro de la celda, ademas del tipo de texto, y esto en una sola celda.-->
+            </fieldset>
+
+            <fieldset>
+                <legend>Telefon</legend>   
+                <input type="tel" placeholder="El teu num de telefon">
+            </fieldset>
+
+            <fieldset>
+                <legend>correu</legend>
+                <input type="email" placeholder="Escriu el teu correu de contacte">
+            </fieldset>
+
+            <fieldset>
+                <legend>Missatge</legend>
+                <input type="text" placeholder="Per favor, escriu el teu missatge aqui">
+            </fieldset>
+                                                                    
+            <fieldset>
+                <input type="submit">    <!--Input types, text, checkbox(caja de verificación tipo no soy un robot), number, radio, email, tel, textarea(espacio mas grande para escribir "submit" vaule="Enviar".) -->
+            </fieldset>
+        </form>
+        
+    </section>
+</section>
+
+
+</body>
+</html>
